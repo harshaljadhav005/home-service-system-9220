@@ -1,0 +1,14 @@
+{
+  "name": "home-service-system",
+  "version": "1.0.0",
+  "description": "Home Service Booking System - Final Year Project",
+  "scripts": {
+    "install-all": "cd backend && npm install && cd ../frontend && npm install",
+    "dev": "concurrently \"cd backend && npm run dev\" \"cd frontend && npm start\"",
+    "backend": "cd backend && npm run dev",
+    "frontend": "cd frontend && npm start"
+  },
+  "keywords": ["home-service", "booking", "react", "nodejs"],
+  "author": "",
+  "license": "MIT"
+}
